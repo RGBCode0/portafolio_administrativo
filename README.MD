@@ -60,7 +60,7 @@ portafolio_rgb/
 ### 1. Clonar el repositorio
 
 ```bash
-git clone <repository-url>
+git clone git@github.com:RGBCode0/portafolio_administrativo.git
 cd portafolio_rgb
 ```
 
